@@ -50,6 +50,10 @@
         margin-right: 8px;
 }
 .amazon-button{
-       display:inline-block;
-       padding:12px 30px;
+        display:inline-block;
+        padding:12px 30px;
+	background-color: brown;
+        color:white;
+	text-decoration: none;
+        border-radius:10px;
 
