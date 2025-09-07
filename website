@@ -15,4 +15,5 @@ margin-bottom: 8px;
 .join-button{
 background-color:white;
 border-color:rgb(37, 154, 244);
-
+border-style :solid;
+border-width:1.5px;
