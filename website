@@ -89,4 +89,6 @@
         background-color:white;
         font-size: 11px;
         width: 100px;
-
+	height:25px;
+        font-style :solid;
+        cursor: pointer;
