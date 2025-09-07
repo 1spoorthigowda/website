@@ -36,4 +36,7 @@ width:60px;
 font-size:11px;
 border: none;
 cursor:pointer;
+margin-right: 8px;
+font-weight: bold;
+}
 
