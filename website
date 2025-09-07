@@ -81,4 +81,8 @@
 	cursor: pointer;
         color: white;
         border-radius: 3px;
+	font-weight: 4px;
+        font-style :solid;
+        margin-right: 8px;
+}
 
