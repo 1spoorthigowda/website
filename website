@@ -17,3 +17,5 @@ background-color:white;
 border-color:rgb(37, 154, 244);
 border-style :solid;
 border-width:1.5px;
+color:rgb(37, 154, 244);
+height:29px;
