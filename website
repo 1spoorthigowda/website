@@ -92,3 +92,10 @@
 	height:25px;
         font-style :solid;
         cursor: pointer;
+        color: rgb(108, 117, 125);
+        border-radius: 3px;
+        font-weight: 4px;
+        border-radius: 5px;
+        border-width: 1.5px;
+}
+
