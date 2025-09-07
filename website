@@ -10,3 +10,6 @@ border-radius:2px;
 cursor:pointer;
 padding: 2px;
 margin-right: 8px;
+margin-bottom: 8px;
+}
+
