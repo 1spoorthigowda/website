@@ -61,4 +61,9 @@
 	text-align: center;
         border: none;
 }
+.GitHub-button{
+        background-color: rgb(46,164,79);
+        border-radius: 5px;
+        border:none ;
+        font-size: 11px;
 
