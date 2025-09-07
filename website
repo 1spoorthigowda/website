@@ -12,4 +12,7 @@ padding: 2px;
 margin-right: 8px;
 margin-bottom: 8px;
 }
+.join-button{
+background-color:white;
+border-color:rgb(37, 154, 244);
 
