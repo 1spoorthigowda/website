@@ -113,5 +113,11 @@
 ._amazon-button:hover {
     	background-color: darkred;
 }
-
+</style>
+<button class="subscribe-button"> SUBSCRIBE</button>
+<h1> </h1>
+<button class="join-button">JION</button>
+<h1> </h1>
+<button class="TWeet-button">Tweet</button>
+<h1> </h1>
     
