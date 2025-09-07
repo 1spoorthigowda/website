@@ -28,4 +28,5 @@ margin-right: 8px;
 .TWeet-button{
 background-color: rgb(15, 147, 241);
 color: white;
-
+height:30px;
+font-size: 13px;
