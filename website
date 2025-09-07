@@ -85,4 +85,8 @@
         font-style :solid;
         margin-right: 8px;
 }
+.downlod-button{
+        background-color:white;
+        font-size: 11px;
+        width: 100px;
 
