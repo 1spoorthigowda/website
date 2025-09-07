@@ -30,3 +30,5 @@ background-color: rgb(15, 147, 241);
 color: white;
 height:30px;
 font-size: 13px;
+border-radius: 15px;
+border-color: rgb(255, 255, 255);
